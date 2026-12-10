@@ -4,23 +4,24 @@ Operating notes for AI coding agents (Claude Code, Codex, Cursor, Copilot and ot
 
 ## What this repository is
 
-First CryptoCurrency representing Wisconsin population: 5,790,000 (2017)
+WisconsinCoin (WISCO) is a 2017 ERC-20 token experiment with a fixed supply of 5,790,000, the population of Wisconsin. The repository is documentation only: it contains no Solidity source, no tests and no audit, and the one deployment (Ropsten testnet) no longer exists.
 
 - Source: https://github.com/nirholas/WisconsinCoin.sol
-- License: Other (see the LICENSE file)
+- License: all rights reserved (see the LICENSE file)
 
 ## Repository layout
 
 - `README.md`
 - `LICENSE`
+- `AGENTS.md`
 
 ## Setup
 
-No package manifest is checked in. Follow the installation steps in `README.md`.
+No package manifest is checked in and nothing needs installing.
 
 ## Commands
 
-No build, test or lint scripts are declared in the tree. Verify changes by running the project as `README.md` describes.
+No build, test or lint scripts are declared in the tree. There is nothing to run. Verify documentation changes against the git history and the LICENSE file, and do not state anything about the contract that the repository cannot prove.
 
 ## Conventions
 
