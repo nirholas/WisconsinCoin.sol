@@ -1,0 +1,23 @@
+# WisconsinCoin.sol
+
+> WisconsinCoin (WISCO) is a 2017 ERC-20 token idea with a fixed supply of 5,790,000, the population of Wisconsin in 2017.
+
+This repository is documentation only: it holds a README, a LICENSE and an AGENTS.md, with no Solidity source, no tests and no audit. The only deployment was a test contract on the Ropsten testnet, which shut down in late 2022, so it can no longer be queried. No mainnet deployment is recorded. All rights reserved.
+
+## Docs
+
+- [README](https://github.com/nirholas/WisconsinCoin.sol/blob/HEAD/README.md): what the token is and its one deployment
+- [What this repository contains](https://github.com/nirholas/WisconsinCoin.sol/blob/HEAD/README.md#what-this-repository-contains)
+- [Token facts](https://github.com/nirholas/WisconsinCoin.sol/blob/HEAD/README.md#token-facts-as-stated-by-the-author)
+- [Deployment](https://github.com/nirholas/WisconsinCoin.sol/blob/HEAD/README.md#deployment)
+- [What it is not](https://github.com/nirholas/WisconsinCoin.sol/blob/HEAD/README.md#what-it-is-not)
+- [FAQ](https://github.com/nirholas/WisconsinCoin.sol/blob/HEAD/README.md#faq)
+- [AGENTS.md](https://github.com/nirholas/WisconsinCoin.sol/blob/HEAD/AGENTS.md): guidance for coding agents
+- [LICENSE](https://github.com/nirholas/WisconsinCoin.sol/blob/HEAD/LICENSE): all rights reserved
+
+## Project
+
+- [Source](https://github.com/nirholas/WisconsinCoin.sol)
+- [Issues](https://github.com/nirholas/WisconsinCoin.sol/issues)
+- [Discussions](https://github.com/nirholas/WisconsinCoin.sol/discussions)
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)
